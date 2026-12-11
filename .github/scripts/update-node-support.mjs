@@ -98,18 +98,17 @@ async function readFallbackEolSchedule() {
 }
 
 async function readSetupNodeStableMajors() {
-  try {
-    const manifest = await fetchText(setupNodeManifestUrl);
-    const versions = JSON.parse(manifest);
-    return new Set(
-      versions
-        .map((entry) => entry.version)
-        .filter((version) => /^\d+\./.test(version))
-        .map((version) => Number(version.split(".")[0]))
-    );
-  } catch {
-    return new Set();
+  const versions = await fetchJson(setupNodeManifestUrl);
+  if (!Array.isArray(versions) || versions.length === 0) {
+    throw new Error("setup-node versions manifest has an unexpected shape.");
   }
+  return new Set(
+    versions
+      .map((entry) => entry?.version)
+      .filter((version) => typeof version === "string" && /^\d+\./.test(version))
+      .map((version) => Number(version.split(".")[0]))
+      .filter((major) => Number.isInteger(major))
+  );
 }
 
 async function main() {
