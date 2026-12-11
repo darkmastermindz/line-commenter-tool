@@ -178,7 +178,7 @@ async function main() {
         .map((major) => {
           const line = `          - node-version: ${stableSetupNodeMajors.has(major) ? `${major}.x` : major}`;
           if (stableSetupNodeMajors.size > 0 && !stableSetupNodeMajors.has(major)) {
-            return `${line}\n            experimental: true`;
+            return `${line}\n            experimental: true\n            allow-alpha: true`;
           }
           return line;
         })
