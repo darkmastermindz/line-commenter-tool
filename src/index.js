@@ -299,9 +299,11 @@ async function writeAtomically(filename, buffer, policy) {
     if (policy.transform.reject_symbolic_links && stat.isSymbolicLink()) {
         throw new Error('Refusing to replace a symbolic link during atomic write.');
     }
+    const nonce = globalThis.crypto?.randomUUID?.()
+        ?? `${Date.now()}.${Math.random().toString(16).slice(2)}`;
     const temporary = path.join(
         path.dirname(filename),
-        `.${path.basename(filename)}.${process.pid}.${Date.now()}.tmp`
+        `.${path.basename(filename)}.${process.pid}.${nonce}.tmp`
     );
 
     try {
