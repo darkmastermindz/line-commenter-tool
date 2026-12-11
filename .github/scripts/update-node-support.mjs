@@ -193,6 +193,10 @@ async function main() {
     })()
   );
   ci = ci.replace(
+    /    strategy:\n(?:      fail-fast:\s*(?:true|false)\n)?/,
+    "    strategy:\n      fail-fast: false\n"
+  );
+  ci = ci.replace(
     /        # Node\.js 27 is currently prerelease-only, so setup-node availability is experimental\.\n/,
     "        # Entries without a stable setup-node manifest release are experimental and cannot block merges.\n"
   );
