@@ -5,7 +5,7 @@
 
 A developer experience utility to comment or uncomment specific lines in files (by regex or explicit strings), while preserving existing inline comments. Built with Node.js for easy integration into developer workflows (for example via Husky Git hooks).
 
-Supports Node.js 22, 24, 26, 27. Node.js 24 is the default development and publishing runtime.
+Supports Node.js 22.18+, 24.11+, 26, 27. Node.js 24 is the default development and publishing runtime.
 
 - Preferred usage: pair it with Husky to automatically comment/uncomment lines during post-checkout, pre-commit, or other Git hooks to streamline local development.
 - Have a success story or a use case to share? Email: oss@hanselwei.dev

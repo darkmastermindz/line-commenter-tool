@@ -9,7 +9,7 @@
     "line-commenter-tool-sh": "bin/line-commenter-tool.sh"
   },
   "engines": {
-    "node": "^22.0.0 || ^24.0.0 || ^26.0.0 || ^27.0.0-0"
+    "node": "^22.18.0 || ^24.11.0 || ^26.0.0 || ^27.0.0-0"
   },
   "scripts": {
     "test": "jest"
@@ -37,8 +37,8 @@
     "url": "https://github.com/darkmastermindz/line-commenter-tool.git"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.17",
-    "@babel/preset-env": "^7.25.3",
+    "@babel/core": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
     "babel-jest": "^30.0.4",
     "jest": "^30.0.4"
   },

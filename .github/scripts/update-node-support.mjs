@@ -3,6 +3,10 @@ const officialScheduleUrl =
 const fallbackEolUrl = "https://endoflife.date/api/nodejs.json";
 const setupNodeManifestUrl =
   "https://raw.githubusercontent.com/actions/node-versions/main/versions-manifest.json";
+const minimumNodeVersions = new Map([
+  [22, "22.18.0"],
+  [24, "24.11.0"],
+]);
 
 async function fetchText(url) {
   const response = await fetch(url);
@@ -146,9 +150,13 @@ async function main() {
   }
 
   const engineRange = supportedMajors
-    .map((major) =>
-      stableSetupNodeMajors.has(major) ? `^${major}.0.0` : `^${major}.0.0-0`
-    )
+    .map((major) => {
+      const minimum = minimumNodeVersions.get(major);
+      if (minimum) return `^${minimum}`;
+      return stableSetupNodeMajors.has(major)
+        ? `^${major}.0.0`
+        : `^${major}.0.0-0`;
+    })
     .join(" || ");
 
   const today = new Date();
@@ -182,7 +190,13 @@ async function main() {
     (() => {
       const entries = supportedMajors
         .map((major) => {
-          const line = `          - node-version: ${stableSetupNodeMajors.has(major) ? `${major}.x` : major}`;
+          const minimum = minimumNodeVersions.get(major);
+          const version = minimum
+            ? `${minimum.split(".").slice(0, 2).join(".")}.x`
+            : stableSetupNodeMajors.has(major)
+              ? `${major}.x`
+              : major;
+          const line = `          - node-version: ${version}`;
           if (!stableSetupNodeMajors.has(major)) {
             return `${line}\n            experimental: true\n            allow_alpha: true`;
           }
@@ -224,7 +238,12 @@ async function main() {
   let readme = fs.readFileSync(readmePath, "utf8");
   readme = readme.replace(
     /Supports Node\.js [^.]+\./,
-    `Supports Node.js ${supportedMajors.join(", ")}.`
+    `Supports Node.js ${supportedMajors
+      .map((major) => {
+        const minimum = minimumNodeVersions.get(major);
+        return minimum ? `${minimum.split(".").slice(0, 2).join(".")}+` : major;
+      })
+      .join(", ")}.`
   );
   readme = readme.replace(
     /Node\.js \d+ is the default development and publishing runtime\./,

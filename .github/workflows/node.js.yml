@@ -19,9 +19,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - node-version: 22.x
+          - node-version: 22.18.x
             allow_alpha: false
-          - node-version: 24.x
+          - node-version: 24.11.x
             allow_alpha: false
           - node-version: 26.x
             allow_alpha: false
