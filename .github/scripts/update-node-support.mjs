@@ -237,17 +237,13 @@ async function main() {
   const readmePath = "README.md";
   let readme = fs.readFileSync(readmePath, "utf8");
   readme = readme.replace(
-    /Supports Node\.js [^.]+\./,
+    /Supports Node\.js .*? Node\.js \d+ is the default development and publishing runtime\./,
     `Supports Node.js ${supportedMajors
       .map((major) => {
         const minimum = minimumNodeVersions.get(major);
         return minimum ? `${minimum.split(".").slice(0, 2).join(".")}+` : major;
       })
-      .join(", ")}.`
-  );
-  readme = readme.replace(
-    /Node\.js \d+ is the default development and publishing runtime\./,
-    `Node.js ${defaultMajor} is the default development and publishing runtime.`
+      .join(", ")}. Node.js ${defaultMajor} is the default development and publishing runtime.`
   );
   fs.writeFileSync(readmePath, readme);
 }
