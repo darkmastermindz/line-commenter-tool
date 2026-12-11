@@ -19,11 +19,14 @@ jobs:
       matrix:
         include:
           - node-version: 22.x
+            allow_alpha: false
           - node-version: 24.x
+            allow_alpha: false
           - node-version: 26.x
+            allow_alpha: false
           - node-version: 27
             experimental: true
-            allow-alpha: true
+            allow_alpha: true
         # See supported Node.js release schedule at https://nodejs.org/en/about/releases/
         # Entries without a stable setup-node manifest release are experimental and cannot block merges.
 
@@ -33,7 +36,7 @@ jobs:
       uses: actions/setup-node@v7
       with:
         node-version: ${{ matrix.node-version }}
-        allow-alpha: ${{ matrix.allow-alpha || false }}
+        allow-alpha: ${{ matrix.allow_alpha }}
         cache: 'npm'
     - run: npm cache clean --force
     - run: npm ci
