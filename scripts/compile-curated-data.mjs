@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import process from 'node:process';
 import { parse } from 'smol-toml';
@@ -24,6 +24,15 @@ export async function compileCuratedData({ root, catalog, check = false }) {
     );
     const profiles = {};
     const families = {};
+    const profileExpectations = {};
+    const expectedCategoryByCapability = {
+        line: 'static',
+        block: 'static',
+        line_and_block: 'static',
+        none: 'no-comment',
+        contextual: 'contextual',
+        unknown: 'unknown',
+    };
 
     for (const filename of profileFiles) {
         const profileSource = requireObject(
@@ -33,6 +42,8 @@ export async function compileCuratedData({ root, catalog, check = false }) {
         const {
             name,
             languages = [],
+            test_category: testCategory,
+            test_action: testAction,
             ...profile
         } = profileSource;
         if (!name || typeof name !== 'string') {
@@ -47,8 +58,21 @@ export async function compileCuratedData({ root, catalog, check = false }) {
         if (!Array.isArray(languages)) {
             throw new Error(`${filename} languages must be an array.`);
         }
+        if (testCategory !== expectedCategoryByCapability[profile.capability]) {
+            throw new Error(
+                `${filename} test_category must match capability "${profile.capability}".`
+            );
+        }
+        const expectedAction = testCategory === 'static' ? 'comment' : 'reject';
+        if (testAction !== expectedAction) {
+            throw new Error(`${filename} test_action must be "${expectedAction}".`);
+        }
         profiles[name] = profile;
         families[name] = languages;
+        profileExpectations[name] = {
+            category: testCategory,
+            action: testAction,
+        };
     }
 
     const unknownProfile = profiles.unknown;
@@ -75,6 +99,15 @@ export async function compileCuratedData({ root, catalog, check = false }) {
             throw new Error(`Comment overlay references an unknown Linguist language: "${languageName}".`);
         }
     }
+    const missingAssignments = Object.keys(catalog.languages).filter(
+        (languageName) => !profileAssignments.has(languageName)
+    );
+    if (missingAssignments.length > 0) {
+        throw new Error(
+            `Comment overlay is missing TOML assignments for ${missingAssignments.length} ` +
+            `Linguist languages, including "${missingAssignments[0]}".`
+        );
+    }
 
     const generatedOverlay = {
         schemaVersion: 1,
@@ -85,7 +118,7 @@ export async function compileCuratedData({ root, catalog, check = false }) {
         languages: Object.fromEntries(
             Object.keys(catalog.languages).map((languageName) => [
                 languageName,
-                structuredClone(profiles[profileAssignments.get(languageName)] ?? unknownProfile),
+                structuredClone(profiles[profileAssignments.get(languageName)]),
             ])
         ),
     };
@@ -95,14 +128,52 @@ export async function compileCuratedData({ root, catalog, check = false }) {
         sourcePath: 'scripts/data/language-policy.toml',
         ...policy,
     };
+    const rejectionMessages = {
+        'no-comment': 'has no supported comment syntax',
+        contextual: 'context-dependent or embedded syntax',
+        unknown: 'comment syntax is not yet reviewed',
+    };
+    const generatedExpectations = {
+        schemaVersion: 1,
+        sourceFormat: 'toml',
+        sourcePath: 'scripts/data/comment-profiles',
+        catalogCommit: catalog.linguist.commit,
+        languageCount: catalog.languageCount,
+        languages: Object.fromEntries(
+            Object.keys(catalog.languages).map((languageName) => {
+                const profileName = profileAssignments.get(languageName);
+                const profile = profiles[profileName];
+                const expectation = {
+                    ...profileExpectations[profileName],
+                    profile: profileName,
+                };
+                if (expectation.action === 'reject') {
+                    expectation.error = rejectionMessages[expectation.category];
+                } else if (profile.line[0]) {
+                    const delimiter = profile.line[0];
+                    expectation.output =
+                        `${delimiter.open}${delimiter.separator ?? ' '}TODO\n`;
+                } else if (profile.block[0]) {
+                    const delimiter = profile.block[0];
+                    expectation.output = `${delimiter.open} TODO ${delimiter.close}\n`;
+                } else {
+                    throw new Error(`${profileName} has no usable test comment delimiter.`);
+                }
+                return [languageName, expectation];
+            })
+        ),
+    };
 
     const outputs = [
-        ['comment-overlay.json', `${JSON.stringify(generatedOverlay, null, 2)}\n`],
-        ['language-policy.json', `${JSON.stringify(generatedPolicy, null, 2)}\n`],
+        ['src/data', 'comment-overlay.json', `${JSON.stringify(generatedOverlay, null, 2)}\n`],
+        ['src/data', 'language-policy.json', `${JSON.stringify(generatedPolicy, null, 2)}\n`],
+        ['test/data', 'language-expectations.json', `${JSON.stringify(generatedExpectations, null, 2)}\n`],
     ];
 
-    for (const [filename, content] of outputs) {
-        const outputPath = resolve(root, 'src/data', filename);
+    for (const [directory, filename, content] of outputs) {
+        const outputDirectory = resolve(root, directory);
+        await mkdir(outputDirectory, { recursive: true });
+        const outputPath = resolve(outputDirectory, filename);
         if (check) {
             let existing;
             try {
@@ -120,7 +191,7 @@ export async function compileCuratedData({ root, catalog, check = false }) {
         }
     }
 
-    return { generatedOverlay, generatedPolicy };
+    return { generatedOverlay, generatedPolicy, generatedExpectations };
 }
 
 if (isDirectRun) {
@@ -133,6 +204,6 @@ if (isDirectRun) {
     console.log(
         check
             ? 'TOML-curated JSON is reproducible and current.'
-            : `Compiled curated TOML for ${catalog.languageCount} languages.`
+            : `Compiled curated TOML for ${catalog.languageCount} languages and test cases.`
     );
 }

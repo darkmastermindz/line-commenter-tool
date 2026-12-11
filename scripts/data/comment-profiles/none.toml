@@ -3,6 +3,8 @@ capability = "none"
 line = []
 block = []
 context = "none"
+test_category = "no-comment"
+test_action = "reject"
 languages = [
   "2-Dimensional Array",
   "CSV",

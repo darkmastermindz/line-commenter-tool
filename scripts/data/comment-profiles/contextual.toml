@@ -3,6 +3,8 @@ capability = "contextual"
 line = []
 block = []
 context = "contextual"
+test_category = "contextual"
+test_action = "reject"
 languages = [
   "Astro",
   "Blade",

@@ -2,6 +2,8 @@ name = "hash-and-c-block"
 capability = "line_and_block"
 preferred = "line"
 context = "static"
+test_category = "static"
+test_action = "comment"
 languages = [
   "HCL",
 ]

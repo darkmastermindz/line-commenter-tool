@@ -10,6 +10,21 @@ const temporaryDirectories = [];
 const execFileAsync = promisify(execFile);
 const catalog = fs.readJsonSync('src/data/linguist-catalog.json');
 const overlay = fs.readJsonSync('src/data/comment-overlay.json');
+const expectations = fs.readJsonSync('test/data/language-expectations.json');
+const languageExpectationCases = Object.entries(expectations.languages)
+    .map(([language, expectation]) => [language, expectation.category, expectation]);
+const genericExtensions = new Set(catalog.indexes.genericExtensions);
+const uniqueExtensionCases = Object.entries(catalog.indexes.byExtension)
+    .filter(([extension, languages]) =>
+        !genericExtensions.has(extension) && languages.length === 1
+    )
+    .map(([extension, [language]]) => [extension, language]);
+const uniqueFilenameCases = Object.entries(catalog.indexes.byFilename)
+    .filter(([, languages]) => languages.length === 1)
+    .map(([filename, [language]]) => [filename, language]);
+const uniqueInterpreterCases = Object.entries(catalog.indexes.byInterpreter)
+    .filter(([, languages]) => languages.length === 1)
+    .map(([interpreter, [language]]) => [interpreter, language]);
 
 async function temporaryFile(filename, content, encoding = undefined) {
     const directory = await fs.mkdtemp(path.join(os.tmpdir(), 'line-commenter-'));
@@ -46,6 +61,28 @@ describe('generated Linguist catalog', () => {
             commit: 'ebda35ed17a8c60935e25f0a9845507b1417e479',
             languageCount: 869,
             overlayLanguageCount: 869,
+        });
+    });
+
+    test('has TOML test expectations for all 869 languages and no extras', () => {
+        expect(expectations.catalogCommit).toBe(catalog.linguist.commit);
+        expect(expectations.languageCount).toBe(869);
+        expect(Object.keys(expectations.languages).sort()).toEqual(
+            Object.keys(catalog.languages).sort()
+        );
+
+        const categories = Object.values(expectations.languages).reduce(
+            (counts, expectation) => {
+                counts[expectation.category] = (counts[expectation.category] ?? 0) + 1;
+                return counts;
+            },
+            {}
+        );
+        expect(categories).toEqual({
+            contextual: 28,
+            'no-comment': 10,
+            static: 138,
+            unknown: 693,
         });
     });
 
@@ -106,6 +143,65 @@ describe('generated Linguist catalog', () => {
             reason: 'equivalent-comment-profile',
         });
     });
+});
+
+describe('TOML expectations for every Linguist language', () => {
+    test.each(languageExpectationCases)(
+        '%s follows its generated %s expectation',
+        async (language, category, expectation) => {
+            expect(expectation.category).toBe(category);
+            const original = 'TODO\n';
+            const file = await temporaryFile('language-expectation', original);
+            const operation = processFile('comment', file, 'TODO', [], {
+                silent: true,
+                language,
+            });
+
+            expect(expectation.profile).toBeDefined();
+            if (expectation.action === 'comment') {
+                await operation;
+                expect(await fs.readFile(file, 'utf8')).toBe(expectation.output);
+            } else {
+                await expect(operation).rejects.toThrow(expectation.error);
+                expect(await fs.readFile(file, 'utf8')).toBe(original);
+            }
+        }
+    );
+});
+
+describe('unique catalog detection hints', () => {
+    test.each(uniqueExtensionCases)(
+        'detects %s as %s from a unique extension',
+        async (extension, language) => {
+            await expect(
+                resolveLanguage(`/tmp/project/example${extension}`, Buffer.from('TODO\n'))
+            ).resolves.toMatchObject({ language });
+        }
+    );
+
+    test.each(uniqueFilenameCases)(
+        'detects %s as %s from an exact filename',
+        async (filename, language) => {
+            await expect(
+                resolveLanguage(`/tmp/project/${filename}`, Buffer.from('TODO\n'))
+            ).resolves.toMatchObject({ language, reason: 'filename' });
+        }
+    );
+
+    test.each(uniqueInterpreterCases)(
+        'detects interpreter %s as %s from a shebang',
+        async (interpreter, language) => {
+            await expect(
+                resolveLanguage(
+                    '/tmp/project/script',
+                    Buffer.from(`#!/usr/bin/env ${interpreter}\nTODO\n`)
+                )
+            ).resolves.toMatchObject({
+                language,
+                reason: `shebang:${interpreter.toLowerCase()}`,
+            });
+        }
+    );
 });
 
 describe('comment profiles', () => {
@@ -288,6 +384,8 @@ describe('offline package guarantee', () => {
         });
         expect(overlay.sourceFormat).toBe('toml');
         expect(overlay.sourcePath).toBe('scripts/data/comment-profiles');
+        expect(expectations.sourceFormat).toBe('toml');
+        expect(expectations.sourcePath).toBe('scripts/data/comment-profiles');
     });
 
     test('TOML source reproduces bundled JSON exactly', async () => {
