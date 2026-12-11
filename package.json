@@ -47,5 +47,9 @@
     "commander": "^15.1.0",
     "fs-extra": "^11.2.0",
     "path": "^0.12.7"
+  },
+  "overrides": {
+    "glob": "14.0.9",
+    "minimatch": "11.0.12"
   }
 }
