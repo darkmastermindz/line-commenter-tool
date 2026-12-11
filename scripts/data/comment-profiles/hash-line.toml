@@ -1,0 +1,51 @@
+name = "hash-line"
+capability = "line"
+preferred = "line"
+block = []
+context = "static"
+languages = [
+  "Alpine Abuild",
+  "Awk",
+  "Bicep",
+  "BitBake",
+  "CMake",
+  "CoffeeScript",
+  "Crystal",
+  "Dockerfile",
+  "Earthly",
+  "Easybuild",
+  "Elixir",
+  "Fennel",
+  "Gentoo Ebuild",
+  "Gentoo Eclass",
+  "Gnuplot",
+  "HOCON",
+  "KakouneScript",
+  "Makefile",
+  "Nix",
+  "NumPy",
+  "Open Policy Agent",
+  "OpenRC runscript",
+  "Perl",
+  "PowerShell",
+  "Puppet",
+  "Python",
+  "R",
+  "Ruby",
+  "Shell",
+  "ShellCheck Config",
+  "Snakemake",
+  "Starlark",
+  "TOML",
+  "Tcl",
+  "Tcsh",
+  "Vyper",
+  "YAML",
+  "fish",
+  "jq",
+]
+
+[[line]]
+open = "#"
+placement = "indent"
+separator = " "

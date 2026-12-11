@@ -1,0 +1,15 @@
+name = "dash-line"
+capability = "line"
+preferred = "line"
+block = []
+context = "static"
+languages = [
+  "Ada",
+  "Elm",
+  "Gherkin",
+]
+
+[[line]]
+open = "--"
+placement = "indent"
+separator = " "

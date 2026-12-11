@@ -1,0 +1,14 @@
+name = "ocaml-style"
+capability = "block"
+preferred = "block"
+line = []
+context = "static"
+languages = [
+  "OCaml",
+  "Standard ML",
+]
+
+[[block]]
+open = "(*"
+close = "*)"
+nested = true

@@ -1,0 +1,17 @@
+name = "lisp-style"
+capability = "line_and_block"
+preferred = "line"
+context = "static"
+languages = [
+  "Common Lisp",
+]
+
+[[line]]
+open = ";"
+placement = "indent"
+separator = " "
+
+[[block]]
+open = "#|"
+close = "|#"
+nested = true

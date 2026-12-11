@@ -1,0 +1,62 @@
+name = "c-style"
+capability = "line_and_block"
+preferred = "line"
+context = "static"
+languages = [
+  "ActionScript",
+  "Apex",
+  "ArkTS",
+  "AspectJ",
+  "C",
+  "C#",
+  "C++",
+  "Carbon",
+  "Ceylon",
+  "Cuda",
+  "Cycript",
+  "Dart",
+  "GDScript",
+  "GLSL",
+  "Go",
+  "Groovy",
+  "HLSL",
+  "Hack",
+  "HolyC",
+  "JSON with Comments",
+  "JSON5",
+  "Java",
+  "JavaScript",
+  "Kotlin",
+  "Less",
+  "Metal",
+  "Nim",
+  "Objective-C",
+  "Objective-C++",
+  "Odin",
+  "OpenCL",
+  "OpenQASM",
+  "PHP",
+  "Processing",
+  "SCSS",
+  "Sass",
+  "Scala",
+  "Solidity",
+  "SourcePawn",
+  "Swift",
+  "SystemVerilog",
+  "TSX",
+  "TypeScript",
+  "Vala",
+  "Verilog",
+  "Zig",
+]
+
+[[line]]
+open = "//"
+placement = "indent"
+separator = " "
+
+[[block]]
+open = "/*"
+close = "*/"
+nested = false

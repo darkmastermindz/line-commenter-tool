@@ -1,0 +1,22 @@
+name = "sql-style"
+capability = "line_and_block"
+preferred = "line"
+context = "static"
+languages = [
+  "HiveQL",
+  "PLSQL",
+  "PLpgSQL",
+  "SQL",
+  "SQLPL",
+  "TSQL",
+]
+
+[[line]]
+open = "--"
+placement = "indent"
+separator = " "
+
+[[block]]
+open = "/*"
+close = "*/"
+nested = false

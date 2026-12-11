@@ -1,0 +1,16 @@
+name = "html-block"
+capability = "block"
+preferred = "block"
+line = []
+context = "static"
+languages = [
+  "HTML",
+  "Markdown",
+  "SVG",
+  "XML",
+]
+
+[[block]]
+open = "<!--"
+close = "-->"
+nested = false

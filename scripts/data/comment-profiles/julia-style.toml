@@ -1,0 +1,17 @@
+name = "julia-style"
+capability = "line_and_block"
+preferred = "line"
+context = "static"
+languages = [
+  "Julia",
+]
+
+[[line]]
+open = "#"
+placement = "indent"
+separator = " "
+
+[[block]]
+open = "#="
+close = "=#"
+nested = true

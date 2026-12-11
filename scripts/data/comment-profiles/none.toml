@@ -1,0 +1,17 @@
+name = "none"
+capability = "none"
+line = []
+block = []
+context = "none"
+languages = [
+  "2-Dimensional Array",
+  "CSV",
+  "Checksums",
+  "JSON",
+  "JSONLD",
+  "OASv2-json",
+  "OASv3-json",
+  "Public Key",
+  "Raw token data",
+  "TSV",
+]

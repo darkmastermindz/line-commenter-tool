@@ -1,0 +1,17 @@
+name = "semicolon-line"
+capability = "line"
+preferred = "line"
+block = []
+context = "static"
+languages = [
+  "Clojure",
+  "Emacs Lisp",
+  "Racket",
+  "Rebol",
+  "Scheme",
+]
+
+[[line]]
+open = ";"
+placement = "indent"
+separator = " "

@@ -1,0 +1,24 @@
+name = "haskell-style"
+capability = "line_and_block"
+preferred = "line"
+context = "static"
+languages = [
+  "Agda",
+  "C2hs Haskell",
+  "Dhall",
+  "Haskell",
+  "Idris",
+  "Lean",
+  "Lean 4",
+  "PureScript",
+]
+
+[[line]]
+open = "--"
+placement = "indent"
+separator = " "
+
+[[block]]
+open = "{-"
+close = "-}"
+nested = true

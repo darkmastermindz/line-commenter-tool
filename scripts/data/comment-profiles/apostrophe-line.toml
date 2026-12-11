@@ -1,0 +1,15 @@
+name = "apostrophe-line"
+capability = "line"
+preferred = "line"
+block = []
+context = "static"
+languages = [
+  "VBA",
+  "Visual Basic .NET",
+  "Visual Basic 6.0",
+]
+
+[[line]]
+open = "'"
+placement = "indent"
+separator = " "

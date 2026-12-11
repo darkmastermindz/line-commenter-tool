@@ -1,0 +1,17 @@
+name = "percent-line"
+capability = "line"
+preferred = "line"
+block = []
+context = "static"
+languages = [
+  "Erlang",
+  "MATLAB",
+  "PostScript",
+  "Prolog",
+  "TeX",
+]
+
+[[line]]
+open = "%"
+placement = "indent"
+separator = " "
