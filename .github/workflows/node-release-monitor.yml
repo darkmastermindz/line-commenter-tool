@@ -1,0 +1,72 @@
+name: Node Release Monitor
+
+on:
+  schedule:
+    - cron: "17 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: node-release-monitor
+  cancel-in-progress: false
+
+jobs:
+  propose-node-support-update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Check official Node.js release status
+        run: node .github/scripts/update-node-support.mjs
+
+      - name: Check for repository changes
+        id: changes
+        run: |
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Skip duplicate open pull request
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          count=$(gh pr list --state open --head chore/node-release-support --json number --jq 'length')
+          if [ "$count" != "0" ]; then
+            echo "An open Node release support PR already exists."
+            exit 0
+          fi
+
+      - name: Create human-review pull request
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          count=$(gh pr list --state open --head chore/node-release-support --json number --jq 'length')
+          if [ "$count" != "0" ]; then
+            exit 0
+          fi
+          git switch -C chore/node-release-support
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add package.json package-lock.json README.md .devcontainer/devcontainer.json .github/workflows
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: update supported Node.js releases"
+          git push --force-with-lease origin chore/node-release-support
+          gh pr create \
+            --title "chore: update supported Node.js releases" \
+            --body "This automated update uses the official Node.js release schedule (https://raw.githubusercontent.com/nodejs/Release/main/schedule.json), with endoflife.date Node.js API (https://endoflife.date/api/nodejs.json) as a validated fallback, and https://nodejs.org/en/about/previous-releases for human context. Please review and merge manually; this workflow does not merge changes." \
+            --base "${{ github.ref_name }}" \
+            --head chore/node-release-support
