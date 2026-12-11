@@ -317,6 +317,54 @@ describe('comment symbols and transformations', () => {
         expect(await processFile('uncomment', bothPath, 'same', ['same'])).toBe('same\n');
     });
 
+    test('merges overlapping multiline ranges when two matches share a line', async () => {
+        const original = 'debug(1); debug(\n  2\n);\nkeep();\n';
+        const filePath = await writeScratchFile('js', original);
+        expect(await processFile('comment', filePath, 'debug\\([^;]*\\);', [], { multiline: true }))
+            .toBe('/* debug(1); debug(\n  2\n); */\nkeep();\n');
+        expect(await processFile('uncomment', filePath, 'debug', [], { multiline: true })).toBe(original);
+    });
+
+    test('skips lines inside existing block comments and rejects unsafe block delimiters', async () => {
+        const cssWithBlock = '/*\n  color: red;\n*/\n.a { color: red; }\n';
+        const cssBlockPath = await writeScratchFile('css', cssWithBlock);
+        expect(await processFile('comment', cssBlockPath, 'color: red;'))
+            .toBe('/*\n  color: red;\n*/\n/* .a { color: red; } */\n');
+
+        const cssMultilinePath = await writeScratchFile('css', cssWithBlock);
+        expect(await processFile('comment', cssMultilinePath, 'color: red;', [], { multiline: true }))
+            .toBe('/*\n  color: red;\n*/\n/* .a { color: red; } */\n');
+
+        const jsLiteral = 'const re = /a*/;\n';
+        const jsLiteralPath = await writeScratchFile('js', jsLiteral);
+        await expect(processFile('comment', jsLiteralPath, 're', [], { multiline: true }))
+            .rejects.toThrow(/Cannot wrap span containing "\*\/"/);
+        expect(await fs.readFile(jsLiteralPath, 'utf8')).toBe(jsLiteral);
+
+        const cssInline = '.a { color: red; } /* note */\n';
+        const cssInlinePath = await writeScratchFile('css', cssInline);
+        await expect(processFile('comment', cssInlinePath, 'color: red;'))
+            .rejects.toThrow(/Cannot wrap line containing "\*\/"/);
+        expect(await fs.readFile(cssInlinePath, 'utf8')).toBe(cssInline);
+    });
+
+    test('leaves lines with multiple separate block comments untouched when uncommenting', async () => {
+        const cssLine = '/* theme note */ .a {} /* another note */\n';
+        const cssPath = await writeScratchFile('css', cssLine);
+        expect(await processFile('uncomment', cssPath, 'theme note')).toBe(cssLine);
+
+        const htmlLine = '<!-- a --> <p>b</p> <!-- c -->\n';
+        const htmlPath = await writeScratchFile('html', htmlLine);
+        expect(await processFile('uncomment', htmlPath, 'a')).toBe(htmlLine);
+    });
+
+    test('uncomments indented lines matched by leading indentation regex', async () => {
+        const original = "def f():\n  print('x')\n";
+        const filePath = await writeScratchFile('py', original);
+        expect(await processFile('comment', filePath, '^  print')).toBe("def f():\n  # print('x')\n");
+        expect(await processFile('uncomment', filePath, '^  print')).toBe(original);
+    });
+
     test('dryRun returns transformed content without writing or logging', async () => {
         const original = 'const value = 1;\n';
         const filePath = await writeScratchFile('js', original);

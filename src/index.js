@@ -36,21 +36,63 @@ function createMatcher(regexPattern, strings) {
     return text => (regex !== null && regex.test(text)) || literals.some(s => text.includes(s));
 }
 
+function findBlockCommentRanges(content, blockStart, blockEnd) {
+    const ranges = [];
+    let pos = 0;
+    while (pos < content.length) {
+        const open = content.indexOf(blockStart, pos);
+        if (open === -1) break;
+        const close = content.indexOf(blockEnd, open + blockStart.length);
+        if (close === -1) {
+            ranges.push([open, content.length]);
+            break;
+        }
+        ranges.push([open, close + blockEnd.length]);
+        pos = close + blockEnd.length;
+    }
+    return ranges;
+}
+
+function isInsideAnyRange(start, end, ranges) {
+    return ranges.some(([s, e]) => start >= s && end <= e);
+}
+
+function overlapsAnyRange(start, end, ranges) {
+    return ranges.some(([s, e]) => start < e && end > s);
+}
+
 // Line mode: each line is transformed at most once (so a line matching both a string and the regex loses only one layer).
 function transformLines(content, action, { line: lineSym, blockStart, blockEnd }, matches) {
-    const prefix = lineSym ?? blockStart;
     const uncommentRe = lineSym
         ? new RegExp(`^([ \\t]*)${escapeRegExp(lineSym)}[ \\t]?([\\s\\S]*)$`)
         : new RegExp(`^([ \\t]*)${escapeRegExp(blockStart)}[ \\t]?([\\s\\S]*?)[ \\t]?${escapeRegExp(blockEnd)}[ \\t]*$`);
+    const existingBlocks = !lineSym && action === 'comment'
+        ? findBlockCommentRanges(content, blockStart, blockEnd)
+        : null;
+    let offset = 0;
     return content.split('\n').map(text => {
+        const lineStart = offset;
+        offset += text.length + 1;
         if (action === 'comment') {
             const [, indent, rest] = text.match(/^([ \t]*)([\s\S]*)$/);
-            if (rest.startsWith(prefix) || !matches(text)) return text;   // already commented => skip
-            return lineSym ? `${indent}${lineSym} ${rest}` : `${indent}${blockStart} ${rest} ${blockEnd}`;
+            if (lineSym) {
+                if (rest.startsWith(lineSym) || !matches(text)) return text;   // already commented => skip
+                return `${indent}${lineSym} ${rest}`;
+            }
+            const trimmedStart = lineStart + indent.length;
+            const trimmedEnd = lineStart + text.trimEnd().length;
+            if (isInsideAnyRange(trimmedStart, trimmedEnd, existingBlocks)) return text;
+            if (!matches(text)) return text;
+            if (overlapsAnyRange(trimmedStart, trimmedEnd, existingBlocks) || rest.includes(blockEnd)) {
+                throw new Error(`Cannot wrap line containing "${blockEnd}" in a block comment`);
+            }
+            return `${indent}${blockStart} ${rest} ${blockEnd}`;
         }
         const m = text.match(uncommentRe);
-        if (!m || !matches(m[2])) return text;
-        return `${m[1]}${m[2]}`;  // strips one layer + one optional space, keeps indentation
+        if (!m || (!lineSym && m[2].includes(blockEnd))) return text;
+        const uncommented = `${m[1]}${m[2]}`;
+        if (!matches(uncommented)) return text;
+        return uncommented;  // strips one layer + one optional space, keeps indentation
     }).join('\n');
 }
 
@@ -61,23 +103,36 @@ function transformBlocks(content, action, { blockStart, blockEnd }, regexPattern
         const blockRe = new RegExp(`^([ \\t]*)${escapeRegExp(blockStart)}[ \\t]?([\\s\\S]*?)[ \\t]?${escapeRegExp(blockEnd)}`, 'gm'); // compiled once
         return content.replace(blockRe, (match, indent, inner) => (matches(match) ? `${indent}${inner}` : match));
     }
-    // comment: each regex/string match (may span lines) is expanded to whole lines and wrapped in ONE block
+    // comment: each regex/string match (may span lines) is expanded to whole lines, merged when overlapping, and wrapped in ONE block
     const sources = [regexPattern, ...(strings || []).filter(Boolean).map(escapeRegExp)].filter(Boolean);
     if (sources.length === 0) return content;
     const targetRe = new RegExp(sources.map(s => `(?:${s})`).join('|'), 'gm');
-    let result = '';
-    let last = 0;
+    const ranges = [];
     for (const m of content.matchAll(targetRe)) {
         if (m[0] === '') continue;
         const start = content.lastIndexOf('\n', m.index - 1) + 1;
-        if (start < last) continue;               // overlaps a span already wrapped
         let end = m.index + m[0].length;
         if (content[end - 1] === '\n') end -= 1;
         const nl = content.indexOf('\n', end);
         end = nl === -1 ? content.length : nl;
+        if (ranges.length > 0 && start <= ranges[ranges.length - 1][1]) {
+            ranges[ranges.length - 1][1] = Math.max(ranges[ranges.length - 1][1], end);
+        } else {
+            ranges.push([start, end]);
+        }
+    }
+    const existingBlocks = findBlockCommentRanges(content, blockStart, blockEnd);
+    let result = '';
+    let last = 0;
+    for (const [start, end] of ranges) {
         const span = content.slice(start, end);
-        if (span.trimStart().startsWith(blockStart)) continue;
         const indent = span.match(/^[ \t]*/)[0];
+        const trimmedStart = start + indent.length;
+        const trimmedEnd = start + span.trimEnd().length;
+        if (isInsideAnyRange(trimmedStart, trimmedEnd, existingBlocks)) continue;
+        if (overlapsAnyRange(trimmedStart, trimmedEnd, existingBlocks) || span.includes(blockEnd)) {
+            throw new Error(`Cannot wrap span containing "${blockEnd}" in a block comment`);
+        }
         result += content.slice(last, start) + `${indent}${blockStart} ${span.slice(indent.length)} ${blockEnd}`;
         last = end;
     }
