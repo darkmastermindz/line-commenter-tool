@@ -13,11 +13,12 @@ async function fetchText(url) {
 }
 
 async function fetchJson(url) {
-  const response = await fetch(url);
-  if (!response.ok) {
-    throw new Error(`Failed to fetch ${url}: ${response.status} ${response.statusText}`);
+  const text = await fetchText(url);
+  try {
+    return JSON.parse(text);
+  } catch (error) {
+    throw new Error(`Failed to parse JSON from ${url}: ${error.message}`);
   }
-  return response.json();
 }
 
 function parseIsoDate(value) {
@@ -102,13 +103,17 @@ async function readSetupNodeStableMajors() {
   if (!Array.isArray(versions) || versions.length === 0) {
     throw new Error("setup-node versions manifest has an unexpected shape.");
   }
-  return new Set(
+  const majors = new Set(
     versions
       .map((entry) => entry?.version)
       .filter((version) => typeof version === "string" && /^\d+\./.test(version))
       .map((version) => Number(version.split(".")[0]))
       .filter((major) => Number.isInteger(major))
   );
+  if (majors.size === 0) {
+    throw new Error("setup-node versions manifest contained no valid versions.");
+  }
+  return majors;
 }
 
 async function main() {
@@ -141,7 +146,9 @@ async function main() {
   }
 
   const engineRange = supportedMajors
-    .map((major) => `^${major}.0.0`)
+    .map((major) =>
+      stableSetupNodeMajors.has(major) ? `^${major}.0.0` : `^${major}.0.0-0`
+    )
     .join(" || ");
 
   const today = new Date();
@@ -176,7 +183,7 @@ async function main() {
       const entries = supportedMajors
         .map((major) => {
           const line = `          - node-version: ${stableSetupNodeMajors.has(major) ? `${major}.x` : major}`;
-          if (stableSetupNodeMajors.size > 0 && !stableSetupNodeMajors.has(major)) {
+          if (!stableSetupNodeMajors.has(major)) {
             return `${line}\n            experimental: true\n            allow_alpha: true`;
           }
           return `${line}\n            allow_alpha: false`;
