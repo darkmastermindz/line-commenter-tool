@@ -1,0 +1,20 @@
+name = "lua-style"
+capability = "line_and_block"
+preferred = "line"
+context = "static"
+test_category = "static"
+test_action = "comment"
+languages = [
+  "Lua",
+  "Luau",
+]
+
+[[line]]
+open = "--"
+placement = "indent"
+separator = " "
+
+[[block]]
+open = "--[["
+close = "]]"
+nested = false

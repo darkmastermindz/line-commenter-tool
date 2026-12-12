@@ -1,0 +1,15 @@
+name = "css-block"
+capability = "block"
+preferred = "block"
+line = []
+context = "static"
+test_category = "static"
+test_action = "comment"
+languages = [
+  "CSS",
+]
+
+[[block]]
+open = "/*"
+close = "*/"
+nested = false
