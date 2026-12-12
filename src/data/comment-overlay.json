@@ -6,10 +6,23 @@
   "languageCount": 869,
   "languages": {
     "1C Enterprise": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "2-Dimensional Array": {
       "capability": "none",
@@ -18,10 +31,23 @@
       "context": "none"
     },
     "4D": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "ABAP": {
       "capability": "unknown",
@@ -30,16 +56,36 @@
       "context": "unknown"
     },
     "ABAP CDS": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "ABNF": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "ActionScript": {
       "capability": "line_and_block",
@@ -117,10 +163,23 @@
       "context": "unknown"
     },
     "Aiken": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "AL": {
       "capability": "unknown",
@@ -129,10 +188,23 @@
       "context": "unknown"
     },
     "Aleo": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "ALGOL": {
       "capability": "unknown",
@@ -141,10 +213,23 @@
       "context": "unknown"
     },
     "Alloy": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Alpine Abuild": {
       "capability": "line",
@@ -196,10 +281,23 @@
       "context": "unknown"
     },
     "ANTLR": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "ApacheConf": {
       "capability": "unknown",
@@ -239,10 +337,17 @@
       "context": "unknown"
     },
     "Apollo Guidance Computer": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "AppleScript": {
       "capability": "unknown",
@@ -294,10 +399,23 @@
       "context": "unknown"
     },
     "ASL": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "ASN.1": {
       "capability": "unknown",
@@ -379,10 +497,23 @@
       "context": "unknown"
     },
     "Avro IDL": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Awk": {
       "capability": "line",
@@ -398,16 +529,42 @@
       ]
     },
     "B": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "B (Formal Method)": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "B4X": {
       "capability": "unknown",
@@ -482,10 +639,17 @@
       "context": "unknown"
     },
     "BibTeX Style": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "%",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Bicep": {
       "capability": "line",
@@ -507,10 +671,17 @@
       "context": "unknown"
     },
     "BIRD2": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Bison": {
       "capability": "unknown",
@@ -538,16 +709,30 @@
       "context": "contextual"
     },
     "BlitzBasic": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "'",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "BlitzMax": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "'",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Blueprint": {
       "capability": "unknown",
@@ -562,10 +747,17 @@
       "context": "unknown"
     },
     "Bluespec BH": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "--",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Boo": {
       "capability": "unknown",
@@ -580,10 +772,17 @@
       "context": "unknown"
     },
     "BQN": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Brainfuck": {
       "capability": "unknown",
@@ -604,10 +803,17 @@
       "context": "unknown"
     },
     "Browserslist": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Bru": {
       "capability": "unknown",
@@ -722,10 +928,23 @@
       "context": "unknown"
     },
     "Cadence": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Cairo": {
       "capability": "unknown",
@@ -746,22 +965,55 @@
       "context": "unknown"
     },
     "Cangjie": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "CAP CDS": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Cap'n Proto": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Carbon": {
       "capability": "line_and_block",
@@ -783,10 +1035,23 @@
       ]
     },
     "CartoCSS": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Cedar": {
       "capability": "unknown",
@@ -814,10 +1079,23 @@
       ]
     },
     "Chapel": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Charity": {
       "capability": "unknown",
@@ -832,10 +1110,23 @@
       "context": "none"
     },
     "ChucK": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "CIL": {
       "capability": "unknown",
@@ -874,10 +1165,23 @@
       "context": "unknown"
     },
     "Clean": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Click": {
       "capability": "unknown",
@@ -886,10 +1190,17 @@
       "context": "unknown"
     },
     "CLIPS": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "CLLE": {
       "capability": "unknown",
@@ -917,16 +1228,42 @@
       "context": "unknown"
     },
     "Cloud Firestore Security Rules": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Clue": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "CMake": {
       "capability": "line",
@@ -1016,10 +1353,23 @@
       "context": "unknown"
     },
     "Compact": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Component Pascal": {
       "capability": "line_and_block",
@@ -1077,10 +1427,17 @@
       "context": "unknown"
     },
     "crontab": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Crystal": {
       "capability": "line",
@@ -1096,10 +1453,17 @@
       ]
     },
     "CSON": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Csound": {
       "capability": "unknown",
@@ -1219,10 +1583,17 @@
       "context": "unknown"
     },
     "Cython": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "D": {
       "capability": "line_and_block",
@@ -1287,10 +1658,23 @@
       ]
     },
     "Daslang": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "DataFlex": {
       "capability": "unknown",
@@ -1323,16 +1707,36 @@
       "context": "unknown"
     },
     "desktop": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Device Modeling Language": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Dhall": {
       "capability": "line_and_block",
@@ -1366,10 +1770,17 @@
       "context": "unknown"
     },
     "dircolors": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "DirectX 3D File": {
       "capability": "unknown",
@@ -1378,16 +1789,36 @@
       "context": "unknown"
     },
     "DM": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "DNS Zone": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Dockerfile": {
       "capability": "line",
@@ -1409,28 +1840,68 @@
       "context": "unknown"
     },
     "Dotenv": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "DTrace": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Dune": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Dylan": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "E": {
       "capability": "unknown",
@@ -1507,10 +1978,17 @@
       "context": "unknown"
     },
     "ECLiPSe": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "%",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Ecmarkup": {
       "capability": "contextual",
@@ -1549,10 +2027,17 @@
       "context": "unknown"
     },
     "Eiffel": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "--",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "EJS": {
       "capability": "contextual",
@@ -1587,10 +2072,17 @@
       ]
     },
     "Elvish": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Elvish Transcript": {
       "capability": "contextual",
@@ -1612,10 +2104,17 @@
       ]
     },
     "EmberScript": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "env-spec": {
       "capability": "unknown",
@@ -1761,10 +2260,23 @@
       ]
     },
     "FlatBuffers": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Flix": {
       "capability": "unknown",
@@ -1803,10 +2315,17 @@
       "context": "unknown"
     },
     "Fortran Free Form": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "!",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "FPP": {
       "capability": "unknown",
@@ -1833,10 +2352,17 @@
       "context": "unknown"
     },
     "Futhark": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "--",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "G-code": {
       "capability": "unknown",
@@ -1863,16 +2389,30 @@
       "context": "unknown"
     },
     "GAP": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "GCC Machine Description": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "GDB": {
       "capability": "unknown",
@@ -1900,10 +2440,23 @@
       ]
     },
     "GDShader": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "GEDCOM": {
       "capability": "unknown",
@@ -1980,10 +2533,17 @@
       "context": "unknown"
     },
     "Gettext Catalog": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Gherkin": {
       "capability": "line",
@@ -1999,10 +2559,17 @@
       ]
     },
     "Git Attributes": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Git Commit": {
       "capability": "unknown",
@@ -2017,16 +2584,36 @@
       "context": "unknown"
     },
     "Git Revision List": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Gleam": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Glimmer JS": {
       "capability": "contextual",
@@ -2072,10 +2659,17 @@
       "context": "unknown"
     },
     "GN": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Gno": {
       "capability": "unknown",
@@ -2122,10 +2716,23 @@
       "context": "unknown"
     },
     "Go Module": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Go Template": {
       "capability": "unknown",
@@ -2134,10 +2741,23 @@
       "context": "unknown"
     },
     "Go Workspace": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Godot Resource": {
       "capability": "unknown",
@@ -2152,10 +2772,23 @@
       "context": "unknown"
     },
     "Goose": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Gosu": {
       "capability": "unknown",
@@ -2182,10 +2815,23 @@
       "context": "unknown"
     },
     "Grammatical Framework": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "--",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "{-",
+          "close": "-}",
+          "nested": true
+        }
+      ]
     },
     "Graph Modeling Language": {
       "capability": "unknown",
@@ -2424,10 +3070,17 @@
       "context": "unknown"
     },
     "Hosts File": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "HTML": {
       "capability": "block",
@@ -2509,10 +3162,17 @@
       "context": "unknown"
     },
     "IDL": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Idris": {
       "capability": "line_and_block",
@@ -2570,10 +3230,23 @@
       "context": "unknown"
     },
     "ImHex Pattern Language": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Indent Profile": {
       "capability": "unknown",
@@ -2612,10 +3285,17 @@
       "context": "unknown"
     },
     "Ioke": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "IRC log": {
       "capability": "unknown",
@@ -2636,10 +3316,23 @@
       "context": "unknown"
     },
     "ISPC": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "J": {
       "capability": "unknown",
@@ -2776,10 +3469,23 @@
       "context": "contextual"
     },
     "Jison": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Jison Lex": {
       "capability": "unknown",
@@ -2788,10 +3494,23 @@
       "context": "unknown"
     },
     "Jolie": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "jq": {
       "capability": "line",
@@ -2925,22 +3644,55 @@
       ]
     },
     "KCL": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "KDL": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "KerboScript": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "KerML": {
       "capability": "unknown",
@@ -2949,10 +3701,23 @@
       "context": "unknown"
     },
     "KFramework": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "KiCad Layout": {
       "capability": "unknown",
@@ -2961,10 +3726,17 @@
       "context": "unknown"
     },
     "KiCad Legacy Layout": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "KiCad Schematic": {
       "capability": "unknown",
@@ -2973,10 +3745,17 @@
       "context": "unknown"
     },
     "Kickstart": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Kit": {
       "capability": "unknown",
@@ -2985,10 +3764,23 @@
       "context": "unknown"
     },
     "Koka": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "KoLmafia ASH": {
       "capability": "unknown",
@@ -3022,10 +3814,23 @@
       "context": "unknown"
     },
     "Kusto": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "kvlang": {
       "capability": "unknown",
@@ -3040,10 +3845,23 @@
       "context": "unknown"
     },
     "Lambdapi": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Langium": {
       "capability": "unknown",
@@ -3052,10 +3870,23 @@
       "context": "unknown"
     },
     "Lark": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Lasso": {
       "capability": "unknown",
@@ -3133,16 +3964,36 @@
       ]
     },
     "Lex": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "LFE": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "LigoLANG": {
       "capability": "unknown",
@@ -3151,10 +4002,17 @@
       "context": "unknown"
     },
     "LilyPond": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "%",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Limbo": {
       "capability": "unknown",
@@ -3187,10 +4045,17 @@
       "context": "unknown"
     },
     "Liquidsoap": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Literate Agda": {
       "capability": "contextual",
@@ -3217,10 +4082,17 @@
       "context": "unknown"
     },
     "LiveScript": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "LLVM": {
       "capability": "unknown",
@@ -3247,10 +4119,17 @@
       "context": "unknown"
     },
     "Logtalk": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "%",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "LOLCODE": {
       "capability": "unknown",
@@ -3277,10 +4156,23 @@
       "context": "unknown"
     },
     "LSL": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "LTspice Symbol": {
       "capability": "unknown",
@@ -3345,16 +4237,30 @@
       "context": "unknown"
     },
     "M4": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "M4Sugar": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Macaulay2": {
       "capability": "unknown",
@@ -3444,10 +4350,17 @@
       "context": "unknown"
     },
     "MAXScript": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "--",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "mcfunction": {
       "capability": "unknown",
@@ -3571,10 +4484,17 @@
       "context": "unknown"
     },
     "Mirah": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "mIRC Script": {
       "capability": "unknown",
@@ -3645,16 +4565,36 @@
       "context": "unknown"
     },
     "Monkey": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "'",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Monkey C": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Moocode": {
       "capability": "unknown",
@@ -3687,22 +4627,61 @@
       "context": "unknown"
     },
     "Move": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "MQL4": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "MQL5": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "MTML": {
       "capability": "unknown",
@@ -3717,10 +4696,23 @@
       "context": "unknown"
     },
     "mupad": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Muse": {
       "capability": "unknown",
@@ -3741,10 +4733,17 @@
       "context": "unknown"
     },
     "nanorc": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Nasal": {
       "capability": "unknown",
@@ -3765,16 +4764,36 @@
       "context": "unknown"
     },
     "Nearley": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Nemerle": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "NEON": {
       "capability": "unknown",
@@ -3789,10 +4808,23 @@
       "context": "unknown"
     },
     "NetLinx": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "NetLinx+ERB": {
       "capability": "unknown",
@@ -3801,16 +4833,30 @@
       "context": "unknown"
     },
     "NetLogo": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "NewLisp": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Nextflow": {
       "capability": "unknown",
@@ -3850,10 +4896,17 @@
       ]
     },
     "Ninja": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Nit": {
       "capability": "unknown",
@@ -3887,10 +4940,23 @@
       "context": "unknown"
     },
     "Noir": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "NPM Config": {
       "capability": "unknown",
@@ -3991,10 +5057,17 @@
       "context": "unknown"
     },
     "Object Data Instance Notation": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "--",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Objective-C": {
       "capability": "line_and_block",
@@ -4035,10 +5108,23 @@
       ]
     },
     "Objective-J": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "ObjectScript": {
       "capability": "unknown",
@@ -4097,10 +5183,23 @@
       "context": "unknown"
     },
     "ooc": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Opa": {
       "capability": "unknown",
@@ -4203,16 +5302,36 @@
       "context": "unknown"
     },
     "OpenStep Property List": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "OpenType Feature File": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Option List": {
       "capability": "unknown",
@@ -4239,10 +5358,23 @@
       "context": "unknown"
     },
     "Ox": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Oxygene": {
       "capability": "unknown",
@@ -4257,10 +5389,23 @@
       "context": "unknown"
     },
     "P4": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Pact": {
       "capability": "unknown",
@@ -4269,10 +5414,17 @@
       "context": "unknown"
     },
     "Pan": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Papyrus": {
       "capability": "unknown",
@@ -4293,10 +5445,17 @@
       "context": "unknown"
     },
     "Parrot Internal Representation": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Pascal": {
       "capability": "line_and_block",
@@ -4386,10 +5545,17 @@
       "context": "unknown"
     },
     "PicoLisp": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "PigLatin": {
       "capability": "unknown",
@@ -4404,10 +5570,17 @@
       "context": "unknown"
     },
     "Pip Requirements": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "pkg-config": {
       "capability": "unknown",
@@ -4416,10 +5589,23 @@
       "context": "unknown"
     },
     "Pkl": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "PL/I": {
       "capability": "unknown",
@@ -4490,16 +5676,36 @@
       "context": "unknown"
     },
     "Polar": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Pony": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Portugol": {
       "capability": "unknown",
@@ -4508,10 +5714,23 @@
       "context": "unknown"
     },
     "PostCSS": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "PostScript": {
       "capability": "line",
@@ -4527,16 +5746,42 @@
       ]
     },
     "POV-Ray SDL": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Power Query": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "PowerBuilder": {
       "capability": "unknown",
@@ -4570,10 +5815,23 @@
       "context": "unknown"
     },
     "Pro*C": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Processing": {
       "capability": "line_and_block",
@@ -4632,16 +5890,36 @@
       "context": "unknown"
     },
     "Protocol Buffer": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Protocol Buffer Text Format": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Public Key": {
       "capability": "none",
@@ -4743,10 +6021,17 @@
       "context": "unknown"
     },
     "QMake": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "QML": {
       "capability": "unknown",
@@ -4755,10 +6040,23 @@
       "context": "unknown"
     },
     "Qt Script": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Quake": {
       "capability": "unknown",
@@ -4767,10 +6065,23 @@
       "context": "unknown"
     },
     "QuakeC": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Quartus Simulation IP": {
       "capability": "unknown",
@@ -4823,10 +6134,17 @@
       "context": "unknown"
     },
     "Raku": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "RAML": {
       "capability": "unknown",
@@ -4841,10 +6159,23 @@
       "context": "unknown"
     },
     "RAScript": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Raw token data": {
       "capability": "none",
@@ -4853,10 +6184,17 @@
       "context": "none"
     },
     "RBS": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "RDoc": {
       "capability": "unknown",
@@ -4865,10 +6203,17 @@
       "context": "unknown"
     },
     "Readline Config": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "REALbasic": {
       "capability": "unknown",
@@ -4921,10 +6266,17 @@
       "context": "unknown"
     },
     "Red": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Redcode": {
       "capability": "unknown",
@@ -4933,16 +6285,36 @@
       "context": "unknown"
     },
     "Redirect Rules": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Redscript": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Regular Expression": {
       "capability": "unknown",
@@ -4951,10 +6323,17 @@
       "context": "unknown"
     },
     "Ren'Py": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "RenderScript": {
       "capability": "unknown",
@@ -4994,10 +6373,23 @@
       "context": "unknown"
     },
     "Rez": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Rhai": {
       "capability": "unknown",
@@ -5036,10 +6428,17 @@
       "context": "unknown"
     },
     "Robots Exclusion Rules": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Roc": {
       "capability": "unknown",
@@ -5066,16 +6465,36 @@
       "context": "unknown"
     },
     "RON": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "ROS Interface": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Rouge": {
       "capability": "unknown",
@@ -5090,10 +6509,23 @@
       "context": "unknown"
     },
     "RPC": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "RPGLE": {
       "capability": "unknown",
@@ -5121,10 +6553,17 @@
       ]
     },
     "RUNOFF": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "!",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Rust": {
       "capability": "line_and_block",
@@ -5158,10 +6597,17 @@
       "context": "unknown"
     },
     "Salt": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "SAS": {
       "capability": "unknown",
@@ -5233,10 +6679,23 @@
       ]
     },
     "Scilab": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "SCSS": {
       "capability": "line_and_block",
@@ -5258,10 +6717,17 @@
       ]
     },
     "sed": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Self": {
       "capability": "unknown",
@@ -5276,10 +6742,23 @@
       "context": "unknown"
     },
     "ShaderLab": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Shell": {
       "capability": "line",
@@ -5320,10 +6799,17 @@
       "context": "unknown"
     },
     "Sieve": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Silverstripe Templates": {
       "capability": "unknown",
@@ -5338,10 +6824,17 @@
       "context": "unknown"
     },
     "Singularity": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "SIP": {
       "capability": "unknown",
@@ -5350,10 +6843,23 @@
       "context": "unknown"
     },
     "Skip": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Skript": {
       "capability": "unknown",
@@ -5416,16 +6922,36 @@
       "context": "unknown"
     },
     "SmPL": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "SMT": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Snakemake": {
       "capability": "line",
@@ -5491,10 +7017,23 @@
       "context": "unknown"
     },
     "SpiceDB Schema": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Spline Font Database": {
       "capability": "unknown",
@@ -5503,10 +7042,23 @@
       "context": "unknown"
     },
     "SQF": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "SQL": {
       "capability": "line_and_block",
@@ -5553,16 +7105,30 @@
       "context": "unknown"
     },
     "SRecode Template": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "SSH Config": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Stan": {
       "capability": "unknown",
@@ -5584,10 +7150,17 @@
       ]
     },
     "STAR": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Starlark": {
       "capability": "line",
@@ -5633,10 +7206,23 @@
       "context": "unknown"
     },
     "Stylus": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "SubRip Text": {
       "capability": "unknown",
@@ -5750,10 +7336,23 @@
       ]
     },
     "Tact": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Talon": {
       "capability": "unknown",
@@ -5762,10 +7361,17 @@
       "context": "unknown"
     },
     "Tape": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Tcl": {
       "capability": "line",
@@ -5861,10 +7467,17 @@
       "context": "unknown"
     },
     "TextMate Properties": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Thrift": {
       "capability": "unknown",
@@ -5922,16 +7535,30 @@
       ]
     },
     "Tor Config": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Tree-sitter Query": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "TSPLIB data": {
       "capability": "unknown",
@@ -5990,10 +7617,17 @@
       ]
     },
     "Turing": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "%",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Turtle": {
       "capability": "unknown",
@@ -6063,10 +7697,23 @@
       "context": "unknown"
     },
     "Unified Parallel C": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Unity3D Asset": {
       "capability": "unknown",
@@ -6087,10 +7734,23 @@
       "context": "unknown"
     },
     "UnrealScript": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Untyped Plutus Core": {
       "capability": "unknown",
@@ -6105,10 +7765,23 @@
       "context": "unknown"
     },
     "V": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Vala": {
       "capability": "line_and_block",
@@ -6204,10 +7877,23 @@
       "context": "unknown"
     },
     "Veryl": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Vespa Schema Definition": {
       "capability": "unknown",
@@ -6216,10 +7902,17 @@
       "context": "unknown"
     },
     "VHDL": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "--",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Vim Help File": {
       "capability": "unknown",
@@ -6272,10 +7965,23 @@
       ]
     },
     "Volt": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Vue": {
       "capability": "contextual",
@@ -6297,16 +8003,30 @@
       ]
     },
     "Wavefront Material": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Wavefront Object": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "#",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "WDL": {
       "capability": "unknown",
@@ -6321,10 +8041,17 @@
       "context": "unknown"
     },
     "WebAssembly": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "WebAssembly Interface Type": {
       "capability": "unknown",
@@ -6333,10 +8060,23 @@
       "context": "unknown"
     },
     "WebIDL": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "WebVTT": {
       "capability": "unknown",
@@ -6375,10 +8115,17 @@
       "context": "unknown"
     },
     "Win32 Message File": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": ";",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "Windows Registry Entries": {
       "capability": "unknown",
@@ -6417,16 +8164,42 @@
       "context": "unknown"
     },
     "Wren": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "X BitMap": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "X Font Directory Index": {
       "capability": "unknown",
@@ -6435,16 +8208,42 @@
       "context": "unknown"
     },
     "X PixMap": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "X10": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "xBase": {
       "capability": "unknown",
@@ -6465,10 +8264,17 @@
       "context": "unknown"
     },
     "Xmake": {
-      "capability": "unknown",
-      "line": [],
+      "capability": "line",
+      "preferred": "line",
       "block": [],
-      "context": "unknown"
+      "context": "static",
+      "line": [
+        {
+          "open": "--",
+          "placement": "indent",
+          "separator": " "
+        }
+      ]
     },
     "XML": {
       "capability": "block",
@@ -6484,10 +8290,17 @@
       ]
     },
     "XML Property List": {
-      "capability": "unknown",
+      "capability": "block",
+      "preferred": "block",
       "line": [],
-      "block": [],
-      "context": "unknown"
+      "context": "static",
+      "block": [
+        {
+          "open": "<!--",
+          "close": "-->",
+          "nested": false
+        }
+      ]
     },
     "Xojo": {
       "capability": "unknown",
@@ -6520,10 +8333,23 @@
       "context": "unknown"
     },
     "XS": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "XSLT": {
       "capability": "unknown",
@@ -6593,10 +8419,23 @@
       "context": "unknown"
     },
     "ZenScript": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     },
     "Zephir": {
       "capability": "unknown",
@@ -6636,10 +8475,23 @@
       "context": "unknown"
     },
     "Zmodel": {
-      "capability": "unknown",
-      "line": [],
-      "block": [],
-      "context": "unknown"
+      "capability": "line_and_block",
+      "preferred": "line",
+      "context": "static",
+      "line": [
+        {
+          "open": "//",
+          "placement": "indent",
+          "separator": " "
+        }
+      ],
+      "block": [
+        {
+          "open": "/*",
+          "close": "*/",
+          "nested": false
+        }
+      ]
     }
   }
 }

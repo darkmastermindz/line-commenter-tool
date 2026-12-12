@@ -1,0 +1,16 @@
+name = "bang-line"
+capability = "line"
+preferred = "line"
+block = []
+context = "static"
+test_category = "static"
+test_action = "comment"
+languages = [
+  "Fortran Free Form",
+  "RUNOFF",
+]
+
+[[line]]
+open = "!"
+placement = "indent"
+separator = " "

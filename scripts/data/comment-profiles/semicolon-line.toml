@@ -6,6 +6,23 @@ context = "static"
 test_category = "static"
 test_action = "comment"
 languages = [
+  "Win32 Message File",
+  "WebAssembly",
+  "Tree-sitter Query",
+  "SRecode Template",
+  "SMT",
+  "Red",
+  "PicoLisp",
+  "NewLisp",
+  "NetLogo",
+  "LFE",
+  "Ioke",
+  "IDL",
+  "GCC Machine Description",
+  "Dune",
+  "DNS Zone",
+  "CLIPS",
+  "ABNF",
   "Clojure",
   "Emacs Lisp",
   "Racket",

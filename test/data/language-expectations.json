@@ -6,10 +6,10 @@
   "languageCount": 869,
   "languages": {
     "1C Enterprise": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "2-Dimensional Array": {
       "category": "no-comment",
@@ -18,10 +18,10 @@
       "error": "has no supported comment syntax"
     },
     "4D": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "ABAP": {
       "category": "unknown",
@@ -30,16 +30,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "ABAP CDS": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "ABNF": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "ActionScript": {
       "category": "static",
@@ -84,10 +84,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Aiken": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "AL": {
       "category": "unknown",
@@ -96,10 +96,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Aleo": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "ALGOL": {
       "category": "unknown",
@@ -108,10 +108,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Alloy": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Alpine Abuild": {
       "category": "static",
@@ -156,10 +156,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "ANTLR": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "ApacheConf": {
       "category": "unknown",
@@ -186,10 +186,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Apollo Guidance Computer": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "AppleScript": {
       "category": "unknown",
@@ -228,10 +228,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "ASL": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "ASN.1": {
       "category": "unknown",
@@ -300,10 +300,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Avro IDL": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Awk": {
       "category": "static",
@@ -312,16 +312,16 @@
       "output": "# TODO\n"
     },
     "B": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "B (Formal Method)": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "B4X": {
       "category": "unknown",
@@ -396,10 +396,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "BibTeX Style": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "percent-line",
+      "output": "% TODO\n"
     },
     "Bicep": {
       "category": "static",
@@ -414,10 +414,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "BIRD2": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Bison": {
       "category": "unknown",
@@ -438,16 +438,16 @@
       "error": "context-dependent or embedded syntax"
     },
     "BlitzBasic": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "apostrophe-line",
+      "output": "' TODO\n"
     },
     "BlitzMax": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "apostrophe-line",
+      "output": "' TODO\n"
     },
     "Blueprint": {
       "category": "unknown",
@@ -462,10 +462,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Bluespec BH": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "dash-line",
+      "output": "-- TODO\n"
     },
     "Boo": {
       "category": "unknown",
@@ -480,10 +480,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "BQN": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Brainfuck": {
       "category": "unknown",
@@ -504,10 +504,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Browserslist": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Bru": {
       "category": "unknown",
@@ -570,10 +570,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Cadence": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Cairo": {
       "category": "unknown",
@@ -594,22 +594,22 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Cangjie": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "CAP CDS": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Cap'n Proto": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Carbon": {
       "category": "static",
@@ -618,10 +618,10 @@
       "output": "// TODO\n"
     },
     "CartoCSS": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Cedar": {
       "category": "unknown",
@@ -636,10 +636,10 @@
       "output": "// TODO\n"
     },
     "Chapel": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Charity": {
       "category": "unknown",
@@ -654,10 +654,10 @@
       "error": "has no supported comment syntax"
     },
     "ChucK": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "CIL": {
       "category": "unknown",
@@ -696,10 +696,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Clean": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Click": {
       "category": "unknown",
@@ -708,10 +708,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "CLIPS": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "CLLE": {
       "category": "unknown",
@@ -732,16 +732,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Cloud Firestore Security Rules": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Clue": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "CMake": {
       "category": "static",
@@ -804,10 +804,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Compact": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Component Pascal": {
       "category": "static",
@@ -852,10 +852,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "crontab": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Crystal": {
       "category": "static",
@@ -864,10 +864,10 @@
       "output": "# TODO\n"
     },
     "CSON": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Csound": {
       "category": "unknown",
@@ -954,10 +954,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Cython": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "D": {
       "category": "static",
@@ -996,10 +996,10 @@
       "output": "// TODO\n"
     },
     "Daslang": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "DataFlex": {
       "category": "unknown",
@@ -1032,16 +1032,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "desktop": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Device Modeling Language": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Dhall": {
       "category": "static",
@@ -1062,10 +1062,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "dircolors": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "DirectX 3D File": {
       "category": "unknown",
@@ -1074,16 +1074,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "DM": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "DNS Zone": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "Dockerfile": {
       "category": "static",
@@ -1098,28 +1098,28 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Dotenv": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "DTrace": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Dune": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "Dylan": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "E": {
       "category": "unknown",
@@ -1182,10 +1182,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "ECLiPSe": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "percent-line",
+      "output": "% TODO\n"
     },
     "Ecmarkup": {
       "category": "contextual",
@@ -1224,10 +1224,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Eiffel": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "dash-line",
+      "output": "-- TODO\n"
     },
     "EJS": {
       "category": "contextual",
@@ -1248,10 +1248,10 @@
       "output": "-- TODO\n"
     },
     "Elvish": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Elvish Transcript": {
       "category": "contextual",
@@ -1266,10 +1266,10 @@
       "output": "; TODO\n"
     },
     "EmberScript": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "env-spec": {
       "category": "unknown",
@@ -1368,10 +1368,10 @@
       "output": "# TODO\n"
     },
     "FlatBuffers": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Flix": {
       "category": "unknown",
@@ -1410,10 +1410,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Fortran Free Form": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "bang-line",
+      "output": "! TODO\n"
     },
     "FPP": {
       "category": "unknown",
@@ -1440,10 +1440,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Futhark": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "dash-line",
+      "output": "-- TODO\n"
     },
     "G-code": {
       "category": "unknown",
@@ -1470,16 +1470,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "GAP": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "GCC Machine Description": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "GDB": {
       "category": "unknown",
@@ -1494,10 +1494,10 @@
       "output": "// TODO\n"
     },
     "GDShader": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "GEDCOM": {
       "category": "unknown",
@@ -1560,10 +1560,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Gettext Catalog": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Gherkin": {
       "category": "static",
@@ -1572,10 +1572,10 @@
       "output": "-- TODO\n"
     },
     "Git Attributes": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Git Commit": {
       "category": "unknown",
@@ -1590,16 +1590,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Git Revision List": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Gleam": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Glimmer JS": {
       "category": "contextual",
@@ -1632,10 +1632,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "GN": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Gno": {
       "category": "unknown",
@@ -1662,10 +1662,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Go Module": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Go Template": {
       "category": "unknown",
@@ -1674,10 +1674,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Go Workspace": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Godot Resource": {
       "category": "unknown",
@@ -1692,10 +1692,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Goose": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Gosu": {
       "category": "unknown",
@@ -1722,10 +1722,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Grammatical Framework": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "haskell-style",
+      "output": "-- TODO\n"
     },
     "Graph Modeling Language": {
       "category": "unknown",
@@ -1866,10 +1866,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Hosts File": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "HTML": {
       "category": "static",
@@ -1944,10 +1944,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "IDL": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "Idris": {
       "category": "static",
@@ -1992,10 +1992,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "ImHex Pattern Language": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Indent Profile": {
       "category": "unknown",
@@ -2034,10 +2034,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Ioke": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "IRC log": {
       "category": "unknown",
@@ -2058,10 +2058,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "ISPC": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "J": {
       "category": "unknown",
@@ -2172,10 +2172,10 @@
       "error": "context-dependent or embedded syntax"
     },
     "Jison": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Jison Lex": {
       "category": "unknown",
@@ -2184,10 +2184,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Jolie": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "jq": {
       "category": "static",
@@ -2268,22 +2268,22 @@
       "output": "# TODO\n"
     },
     "KCL": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "KDL": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "KerboScript": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "KerML": {
       "category": "unknown",
@@ -2292,10 +2292,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "KFramework": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "KiCad Layout": {
       "category": "unknown",
@@ -2304,10 +2304,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "KiCad Legacy Layout": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "KiCad Schematic": {
       "category": "unknown",
@@ -2316,10 +2316,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Kickstart": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Kit": {
       "category": "unknown",
@@ -2328,10 +2328,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Koka": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "KoLmafia ASH": {
       "category": "unknown",
@@ -2352,10 +2352,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Kusto": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "kvlang": {
       "category": "unknown",
@@ -2370,10 +2370,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Lambdapi": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Langium": {
       "category": "unknown",
@@ -2382,10 +2382,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Lark": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Lasso": {
       "category": "unknown",
@@ -2424,16 +2424,16 @@
       "output": "// TODO\n"
     },
     "Lex": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "LFE": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "LigoLANG": {
       "category": "unknown",
@@ -2442,10 +2442,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "LilyPond": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "percent-line",
+      "output": "% TODO\n"
     },
     "Limbo": {
       "category": "unknown",
@@ -2478,10 +2478,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Liquidsoap": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Literate Agda": {
       "category": "contextual",
@@ -2508,10 +2508,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "LiveScript": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "LLVM": {
       "category": "unknown",
@@ -2538,10 +2538,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Logtalk": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "percent-line",
+      "output": "% TODO\n"
     },
     "LOLCODE": {
       "category": "unknown",
@@ -2568,10 +2568,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "LSL": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "LTspice Symbol": {
       "category": "unknown",
@@ -2610,16 +2610,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "M4": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "M4Sugar": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Macaulay2": {
       "category": "unknown",
@@ -2688,10 +2688,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "MAXScript": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "dash-line",
+      "output": "-- TODO\n"
     },
     "mcfunction": {
       "category": "unknown",
@@ -2802,10 +2802,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Mirah": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "mIRC Script": {
       "category": "unknown",
@@ -2850,16 +2850,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Monkey": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "apostrophe-line",
+      "output": "' TODO\n"
     },
     "Monkey C": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Moocode": {
       "category": "unknown",
@@ -2892,22 +2892,22 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Move": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "MQL4": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "MQL5": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "MTML": {
       "category": "unknown",
@@ -2922,10 +2922,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "mupad": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Muse": {
       "category": "unknown",
@@ -2946,10 +2946,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "nanorc": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Nasal": {
       "category": "unknown",
@@ -2970,16 +2970,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Nearley": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Nemerle": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "NEON": {
       "category": "unknown",
@@ -2994,10 +2994,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "NetLinx": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "NetLinx+ERB": {
       "category": "unknown",
@@ -3006,16 +3006,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "NetLogo": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "NewLisp": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "Nextflow": {
       "category": "unknown",
@@ -3042,10 +3042,10 @@
       "output": "// TODO\n"
     },
     "Ninja": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Nit": {
       "category": "unknown",
@@ -3072,10 +3072,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Noir": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "NPM Config": {
       "category": "unknown",
@@ -3156,10 +3156,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Object Data Instance Notation": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "dash-line",
+      "output": "-- TODO\n"
     },
     "Objective-C": {
       "category": "static",
@@ -3174,10 +3174,10 @@
       "output": "// TODO\n"
     },
     "Objective-J": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "ObjectScript": {
       "category": "unknown",
@@ -3216,10 +3216,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "ooc": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Opa": {
       "category": "unknown",
@@ -3282,16 +3282,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "OpenStep Property List": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "OpenType Feature File": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Option List": {
       "category": "unknown",
@@ -3318,10 +3318,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Ox": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Oxygene": {
       "category": "unknown",
@@ -3336,10 +3336,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "P4": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Pact": {
       "category": "unknown",
@@ -3348,10 +3348,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Pan": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Papyrus": {
       "category": "unknown",
@@ -3372,10 +3372,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Parrot Internal Representation": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Pascal": {
       "category": "static",
@@ -3432,10 +3432,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "PicoLisp": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "PigLatin": {
       "category": "unknown",
@@ -3450,10 +3450,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Pip Requirements": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "pkg-config": {
       "category": "unknown",
@@ -3462,10 +3462,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Pkl": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "PL/I": {
       "category": "unknown",
@@ -3510,16 +3510,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Polar": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Pony": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Portugol": {
       "category": "unknown",
@@ -3528,10 +3528,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "PostCSS": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "PostScript": {
       "category": "static",
@@ -3540,16 +3540,16 @@
       "output": "% TODO\n"
     },
     "POV-Ray SDL": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Power Query": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "PowerBuilder": {
       "category": "unknown",
@@ -3576,10 +3576,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Pro*C": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Processing": {
       "category": "static",
@@ -3618,16 +3618,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Protocol Buffer": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Protocol Buffer Text Format": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Public Key": {
       "category": "no-comment",
@@ -3702,10 +3702,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "QMake": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "QML": {
       "category": "unknown",
@@ -3714,10 +3714,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Qt Script": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Quake": {
       "category": "unknown",
@@ -3726,10 +3726,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "QuakeC": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Quartus Simulation IP": {
       "category": "unknown",
@@ -3768,10 +3768,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Raku": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "RAML": {
       "category": "unknown",
@@ -3786,10 +3786,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "RAScript": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Raw token data": {
       "category": "no-comment",
@@ -3798,10 +3798,10 @@
       "error": "has no supported comment syntax"
     },
     "RBS": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "RDoc": {
       "category": "unknown",
@@ -3810,10 +3810,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Readline Config": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "REALbasic": {
       "category": "unknown",
@@ -3846,10 +3846,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Red": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "Redcode": {
       "category": "unknown",
@@ -3858,16 +3858,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Redirect Rules": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Redscript": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Regular Expression": {
       "category": "unknown",
@@ -3876,10 +3876,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Ren'Py": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "RenderScript": {
       "category": "unknown",
@@ -3906,10 +3906,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Rez": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Rhai": {
       "category": "unknown",
@@ -3948,10 +3948,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Robots Exclusion Rules": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Roc": {
       "category": "unknown",
@@ -3978,16 +3978,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "RON": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "ROS Interface": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Rouge": {
       "category": "unknown",
@@ -4002,10 +4002,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "RPC": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "RPGLE": {
       "category": "unknown",
@@ -4026,10 +4026,10 @@
       "output": "# TODO\n"
     },
     "RUNOFF": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "bang-line",
+      "output": "! TODO\n"
     },
     "Rust": {
       "category": "static",
@@ -4050,10 +4050,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Salt": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "SAS": {
       "category": "unknown",
@@ -4092,10 +4092,10 @@
       "output": "; TODO\n"
     },
     "Scilab": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "SCSS": {
       "category": "static",
@@ -4104,10 +4104,10 @@
       "output": "// TODO\n"
     },
     "sed": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Self": {
       "category": "unknown",
@@ -4122,10 +4122,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "ShaderLab": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Shell": {
       "category": "static",
@@ -4152,10 +4152,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Sieve": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Silverstripe Templates": {
       "category": "unknown",
@@ -4170,10 +4170,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Singularity": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "SIP": {
       "category": "unknown",
@@ -4182,10 +4182,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Skip": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Skript": {
       "category": "unknown",
@@ -4248,16 +4248,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "SmPL": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "SMT": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "Snakemake": {
       "category": "static",
@@ -4290,10 +4290,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "SpiceDB Schema": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Spline Font Database": {
       "category": "unknown",
@@ -4302,10 +4302,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "SQF": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "SQL": {
       "category": "static",
@@ -4326,16 +4326,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "SRecode Template": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "SSH Config": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Stan": {
       "category": "unknown",
@@ -4350,10 +4350,10 @@
       "output": "(* TODO *)\n"
     },
     "STAR": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Starlark": {
       "category": "static",
@@ -4392,10 +4392,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Stylus": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "SubRip Text": {
       "category": "unknown",
@@ -4476,10 +4476,10 @@
       "output": "// TODO\n"
     },
     "Tact": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Talon": {
       "category": "unknown",
@@ -4488,10 +4488,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Tape": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Tcl": {
       "category": "static",
@@ -4566,10 +4566,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "TextMate Properties": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Thrift": {
       "category": "unknown",
@@ -4620,16 +4620,16 @@
       "output": "# TODO\n"
     },
     "Tor Config": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Tree-sitter Query": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "TSPLIB data": {
       "category": "unknown",
@@ -4662,10 +4662,10 @@
       "output": "// TODO\n"
     },
     "Turing": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "percent-line",
+      "output": "% TODO\n"
     },
     "Turtle": {
       "category": "unknown",
@@ -4722,10 +4722,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Unified Parallel C": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Unity3D Asset": {
       "category": "unknown",
@@ -4746,10 +4746,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "UnrealScript": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Untyped Plutus Core": {
       "category": "unknown",
@@ -4764,10 +4764,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "V": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Vala": {
       "category": "static",
@@ -4830,10 +4830,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Veryl": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Vespa Schema Definition": {
       "category": "unknown",
@@ -4842,10 +4842,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "VHDL": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "dash-line",
+      "output": "-- TODO\n"
     },
     "Vim Help File": {
       "category": "unknown",
@@ -4884,10 +4884,10 @@
       "output": "' TODO\n"
     },
     "Volt": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Vue": {
       "category": "contextual",
@@ -4902,16 +4902,16 @@
       "output": "# TODO\n"
     },
     "Wavefront Material": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "Wavefront Object": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "hash-line",
+      "output": "# TODO\n"
     },
     "WDL": {
       "category": "unknown",
@@ -4926,10 +4926,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "WebAssembly": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "WebAssembly Interface Type": {
       "category": "unknown",
@@ -4938,10 +4938,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "WebIDL": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "WebVTT": {
       "category": "unknown",
@@ -4980,10 +4980,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Win32 Message File": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "semicolon-line",
+      "output": "; TODO\n"
     },
     "Windows Registry Entries": {
       "category": "unknown",
@@ -5022,16 +5022,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Wren": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "X BitMap": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "X Font Directory Index": {
       "category": "unknown",
@@ -5040,16 +5040,16 @@
       "error": "comment syntax is not yet reviewed"
     },
     "X PixMap": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "X10": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "xBase": {
       "category": "unknown",
@@ -5070,10 +5070,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Xmake": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "dash-line",
+      "output": "-- TODO\n"
     },
     "XML": {
       "category": "static",
@@ -5082,10 +5082,10 @@
       "output": "<!-- TODO -->\n"
     },
     "XML Property List": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "html-block",
+      "output": "<!-- TODO -->\n"
     },
     "Xojo": {
       "category": "unknown",
@@ -5118,10 +5118,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "XS": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "XSLT": {
       "category": "unknown",
@@ -5184,10 +5184,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "ZenScript": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     },
     "Zephir": {
       "category": "unknown",
@@ -5214,10 +5214,10 @@
       "error": "comment syntax is not yet reviewed"
     },
     "Zmodel": {
-      "category": "unknown",
-      "action": "reject",
-      "profile": "unknown",
-      "error": "comment syntax is not yet reviewed"
+      "category": "static",
+      "action": "comment",
+      "profile": "c-style",
+      "output": "// TODO\n"
     }
   }
 }

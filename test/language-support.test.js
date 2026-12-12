@@ -81,8 +81,8 @@ describe('generated Linguist catalog', () => {
         expect(categories).toEqual({
             contextual: 28,
             'no-comment': 10,
-            static: 138,
-            unknown: 693,
+            static: 322,
+            unknown: 509,
         });
     });
 
@@ -206,6 +206,24 @@ describe('unique catalog detection hints', () => {
 
 describe('comment profiles', () => {
     test.each([
+        ['Aiken', 'sample.ak', 'TODO\n', '// TODO\n'],
+        ['Protocol Buffer', 'schema.proto', 'TODO\n', '// TODO\n'],
+        ['SMT', 'proof.smt', 'TODO\n', '; TODO\n'],
+        ['Bluespec BH', 'module.bh', 'TODO\n', '-- TODO\n'],
+        ['BibTeX Style', 'style.bst', 'TODO\n', '% TODO\n'],
+        ['BlitzMax', 'sample.bmx', 'TODO\n', "' TODO\n"],
+        ['Grammatical Framework', 'grammar.gf', 'TODO\n', '-- TODO\n'],
+        ['XML Property List', 'settings.plist', 'TODO\n', '<!-- TODO -->\n'],
+    ])('comments newly researched static syntax for %s', async (language, filename, input, expected) => {
+        const file = await temporaryFile(filename, input);
+        await processFile('comment', file, 'TODO', [], {
+            silent: true,
+            language,
+        });
+        await expect(fs.readFile(file, 'utf8')).resolves.toBe(expected);
+    });
+
+    test.each([
         ['sample.go', 'package main\nfmt.Println("TODO")\n', 'package main\n// fmt.Println("TODO")\n'],
         ['sample.sql', 'select TODO;\n', '-- select TODO;\n'],
         ['sample.yml', 'enabled: true # TODO\n', '# enabled: true # TODO\n'],
@@ -257,15 +275,15 @@ describe('comment profiles', () => {
 
     test('fails closed for no-comment, unknown, contextual, and ambiguous formats', async () => {
         const cases = [
-            ['strict.json', '{"TODO": true}\n', 'no supported comment syntax'],
-            ['component.vue', '<template>TODO</template>\n', 'context-dependent'],
-            ['source.ak', 'TODO\n', 'not yet reviewed'],
+            ['strict.json', '{"TODO": true}\n', 'no supported comment syntax', undefined],
+            ['component.vue', '<template>TODO</template>\n', 'context-dependent', undefined],
+            ['source.unknown', 'TODO\n', 'not yet reviewed', 'Adobe Font Metrics'],
         ];
 
-        for (const [filename, content, error] of cases) {
+        for (const [filename, content, error, language] of cases) {
             const file = await temporaryFile(filename, content);
             await expect(
-                processFile('comment', file, 'TODO', [], { silent: true })
+                processFile('comment', file, 'TODO', [], { silent: true, language })
             ).rejects.toThrow(error);
             await expect(fs.readFile(file, 'utf8')).resolves.toBe(content);
         }

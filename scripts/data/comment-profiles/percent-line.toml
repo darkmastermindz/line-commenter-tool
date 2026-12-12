@@ -6,6 +6,11 @@ context = "static"
 test_category = "static"
 test_action = "comment"
 languages = [
+  "Turing",
+  "Logtalk",
+  "LilyPond",
+  "ECLiPSe",
+  "BibTeX Style",
   "Erlang",
   "MATLAB",
   "PostScript",

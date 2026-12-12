@@ -8,6 +8,7 @@ languages = [
   "Agda",
   "C2hs Haskell",
   "Dhall",
+  "Grammatical Framework",
   "Haskell",
   "Idris",
   "Lean",

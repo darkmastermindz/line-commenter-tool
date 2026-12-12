@@ -27,6 +27,7 @@ Treat normalized Linguist catalog fields and independently authored comment prof
 4. Assign each Linguist language to exactly one profile. Review-supported profiles may be static `line`, `block`, or `line_and_block`; retain explicit `none`, `unknown`, and `contextual` outcomes. The profile's `test_category` and `test_action` must match its capability.
 5. Preserve fail-closed behavior. Do not assign a guessed profile to an unreviewed or context-dependent format. Ambiguous detection must return candidates and require `--language` unless the configured policy proves the candidates safe.
 6. Run `npm run compile:curated`, then review all generated JSON changes for expected profile assignments and policy provenance.
+7. For rejected-language research, use the pinned Linguist source, its exact compiled TextMate grammar, and pinned sample corpus first. Prefer official language specifications or project documentation for any web corroboration. Reclassify only when a literal static delimiter is both grammar-confirmed and documentation-confirmed (or determinative from an official grammar/spec); otherwise remain `unknown`, `none`, or `contextual`. Never infer support from a substring match, editor preference, or a template/library convention.
 
 ## Update or pin Linguist
 

@@ -10,6 +10,7 @@ languages = [
   "Markdown",
   "SVG",
   "XML",
+  "XML Property List",
 ]
 
 [[block]]

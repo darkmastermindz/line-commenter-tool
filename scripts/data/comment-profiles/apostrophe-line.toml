@@ -6,6 +6,9 @@ context = "static"
 test_category = "static"
 test_action = "comment"
 languages = [
+  "Monkey",
+  "BlitzMax",
+  "BlitzBasic",
   "VBA",
   "Visual Basic .NET",
   "Visual Basic 6.0",

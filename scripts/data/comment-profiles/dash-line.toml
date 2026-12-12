@@ -6,6 +6,13 @@ context = "static"
 test_category = "static"
 test_action = "comment"
 languages = [
+  "Xmake",
+  "VHDL",
+  "Object Data Instance Notation",
+  "MAXScript",
+  "Futhark",
+  "Eiffel",
+  "Bluespec BH",
   "Ada",
   "Elm",
   "Gherkin",
