@@ -1,0 +1,20 @@
+name = "apostrophe-line"
+capability = "line"
+preferred = "line"
+block = []
+context = "static"
+test_category = "static"
+test_action = "comment"
+languages = [
+  "Monkey",
+  "BlitzMax",
+  "BlitzBasic",
+  "VBA",
+  "Visual Basic .NET",
+  "Visual Basic 6.0",
+]
+
+[[line]]
+open = "'"
+placement = "indent"
+separator = " "

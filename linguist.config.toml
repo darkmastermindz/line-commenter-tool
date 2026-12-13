@@ -1,0 +1,6 @@
+version = "9.8.2"
+commit = "ebda35ed17a8c60935e25f0a9845507b1417e479"
+source = "lib/linguist/languages.yml"
+repository = "github-linguist/linguist"
+sourceSha256 = "bd94f41e98cbba24ccd0aa4349fa785a908e0a00dafdca878b14ba3d14f2b0ef"
+genericSha256 = "836f6ba2ae2e3b875dab8b00f6466e2886e176fd73eb7f19807c058fe5ecd50e"

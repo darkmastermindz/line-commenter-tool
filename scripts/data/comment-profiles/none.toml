@@ -1,0 +1,19 @@
+name = "none"
+capability = "none"
+line = []
+block = []
+context = "none"
+test_category = "no-comment"
+test_action = "reject"
+languages = [
+  "2-Dimensional Array",
+  "CSV",
+  "Checksums",
+  "JSON",
+  "JSONLD",
+  "OASv2-json",
+  "OASv3-json",
+  "Public Key",
+  "Raw token data",
+  "TSV",
+]
