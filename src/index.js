@@ -329,9 +329,8 @@ export async function processFile(action, filename, regexPattern, strings = [], 
     const lines = splitLines(decoded.text);
     const matches = createMatcher(regexPattern, strings);
     const protectsShebang = policy.transform.protect_shebang
-        && originalBuffer[0] === 0x23
-        && originalBuffer[1] === 0x21;
-    const shouldMatch = (line, index) =>
+        && lines.length > 0
+        && lines[0].body.startsWith('#!');
         !(protectsShebang && index === 0) && matches(line);
     const transformed = multiline
         ? transformMultiline(lines, action, profile, policy, shouldMatch)
