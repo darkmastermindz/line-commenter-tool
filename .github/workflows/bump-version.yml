@@ -73,6 +73,20 @@ jobs:
       - name: Verify with npm ci
         run: npm ci
 
+      - name: Check package stats
+        continue-on-error: true
+        run: |
+          REPORT_FILE="$(mktemp)"
+          npx -y pkg-stats line-commenter-tool 2>&1 | tee "$REPORT_FILE" || true
+          {
+            echo "## pkg-stats"
+            echo ""
+            echo '```text'
+            cat "$REPORT_FILE"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          rm -f "$REPORT_FILE"
+
       - name: Commit changes
         run: |
           git add package.json package-lock.json
