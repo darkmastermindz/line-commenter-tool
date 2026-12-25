@@ -46,7 +46,7 @@
     "@babel/preset-env": "^8.1.5",
     "babel-jest": "^30.0.4",
     "jest": "^30.0.4",
-    "pkg-stats": "0.7.0"
+    "pkg-stats": "0.7.0",
     "smol-toml": "^1.9.1",
     "yaml": "^2.9.1"
   },
