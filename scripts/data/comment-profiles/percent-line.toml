@@ -1,0 +1,24 @@
+name = "percent-line"
+capability = "line"
+preferred = "line"
+block = []
+context = "static"
+test_category = "static"
+test_action = "comment"
+languages = [
+  "Turing",
+  "Logtalk",
+  "LilyPond",
+  "ECLiPSe",
+  "BibTeX Style",
+  "Erlang",
+  "MATLAB",
+  "PostScript",
+  "Prolog",
+  "TeX",
+]
+
+[[line]]
+open = "%"
+placement = "indent"
+separator = " "

@@ -62,6 +62,7 @@ ${format.usage('Options:')}
   ${format.option('-m, --multiline')}  Enable processing of multiline comments. When this flag is used, the tool will comment or
                   uncomment entire multiline block comments (e.g., /* ... */, <!-- ... -->) based on a full 
                   match of the regex pattern.
+  ${format.option('--language <name>')} Override automatic detection using a GitHub Linguist language name or alias.
 
 ${format.usage('Examples:')}
   ${format.example('1.')} ${format.highlight('Comment')} all lines containing the string ${format.argument('console.log')} in a JavaScript file:
@@ -91,9 +92,37 @@ ${format.usage('Notes:')}
         process.exit(0);
     }
 
-    const silent = args.includes('--silent') || args.includes('-s');
-    const multiline = args.includes('--multiline') || args.includes('-m');
-    const filteredArgs = args.filter(arg => !arg.startsWith('-'));
+    let language;
+    let silent = false;
+    let multiline = false;
+    const filteredArgs = [];
+
+    for (let index = 0; index < args.length; index += 1) {
+        const argument = args[index];
+        if (argument === '--silent' || argument === '-s') {
+            silent = true;
+        } else if (argument === '--multiline' || argument === '-m') {
+            multiline = true;
+        } else if (argument === '--language') {
+            language = args[index + 1];
+            if (!language) {
+                console.error(format.error('Error: --language requires a language name.'));
+                process.exit(1);
+            }
+            index += 1;
+        } else if (argument.startsWith('--language=')) {
+            language = argument.slice('--language='.length);
+            if (!language) {
+                console.error(format.error('Error: --language requires a language name.'));
+                process.exit(1);
+            }
+        } else if (argument.startsWith('-')) {
+            console.error(format.error(`Error: Unknown option ${argument}.`));
+            process.exit(1);
+        } else {
+            filteredArgs.push(argument);
+        }
+    }
 
     const action = filteredArgs[0];
     const filename = filteredArgs[1];
@@ -106,7 +135,7 @@ ${format.usage('Notes:')}
     }
 
     try {
-        const options = { silent, multiline };
+        const options = { silent, multiline, language };
         const sanitizedRegexPattern = escapeRegExp(regexPattern);
         await processFile(action, filename, sanitizedRegexPattern, strings, options);
         if (!silent) {

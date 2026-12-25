@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "sourceFormat": "toml",
+  "sourcePath": "scripts/data/language-policy.toml",
+  "resolution": {
+    "allow_equivalent_comment_profiles": true,
+    "prefer_unique_primary_extension": true,
+    "fail_generic_extensions": true
+  },
+  "transform": {
+    "protect_shebang": true,
+    "reject_non_nestable_block_markers": true,
+    "reject_symbolic_links": true
+  }
+}

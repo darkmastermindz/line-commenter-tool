@@ -1,0 +1,20 @@
+name = "c-style-nested"
+capability = "line_and_block"
+preferred = "line"
+context = "static"
+test_category = "static"
+test_action = "comment"
+languages = [
+  "D",
+  "Rust",
+]
+
+[[line]]
+open = "//"
+placement = "indent"
+separator = " "
+
+[[block]]
+open = "/*"
+close = "*/"
+nested = true

@@ -12,11 +12,16 @@
     "node": "^22.18.0 || ^24.11.0 || ^26.0.0 || ^27.0.0-0"
   },
   "scripts": {
+    "check:generated": "node scripts/compile-curated-data.mjs --check",
+    "compile:curated": "node scripts/compile-curated-data.mjs",
+    "generate:linguist": "node scripts/generate-linguist-data.mjs",
     "test": "jest"
   },
   "files": [
     "bin/",
-    "src/"
+    "src/",
+    "src/data/",
+    "THIRD_PARTY_NOTICES.md"
   ],
   "keywords": [
     "comment",
@@ -42,6 +47,8 @@
     "babel-jest": "^30.0.4",
     "jest": "^30.0.4",
     "pkg-stats": "0.7.0"
+    "smol-toml": "^1.9.1",
+    "yaml": "^2.9.1"
   },
   "dependencies": {
     "chalk": "^6.0.1",

@@ -1,0 +1,37 @@
+name = "contextual"
+capability = "contextual"
+line = []
+block = []
+context = "contextual"
+test_category = "contextual"
+test_action = "reject"
+languages = [
+  "Astro",
+  "Blade",
+  "EJS",
+  "Ecmarkup",
+  "Elvish Transcript",
+  "Glimmer JS",
+  "Glimmer TS",
+  "HTML+ECR",
+  "HTML+EEX",
+  "HTML+ERB",
+  "HTML+PHP",
+  "HTML+Razor",
+  "JavaScript+ERB",
+  "Jinja",
+  "Julia REPL",
+  "Jupyter Notebook",
+  "Literate Agda",
+  "Literate CoffeeScript",
+  "Literate Haskell",
+  "MDX",
+  "OpenAPI Specification v2",
+  "OpenAPI Specification v3",
+  "Python console",
+  "RMarkdown",
+  "Svelte",
+  "Sweave",
+  "Twig",
+  "Vue",
+]

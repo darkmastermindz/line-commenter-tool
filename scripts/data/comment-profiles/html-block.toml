@@ -1,0 +1,19 @@
+name = "html-block"
+capability = "block"
+preferred = "block"
+line = []
+context = "static"
+test_category = "static"
+test_action = "comment"
+languages = [
+  "HTML",
+  "Markdown",
+  "SVG",
+  "XML",
+  "XML Property List",
+]
+
+[[block]]
+open = "<!--"
+close = "-->"
+nested = false
